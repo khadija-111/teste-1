@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<LinearLayout
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Formulaire d'inscription"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#000000"
+        android:padding="16dp"/>
+    <!-- Label pour nom -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nom"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Champ de saisie nom -->
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez votre nom"
+        android:textSize="16sp"
+        android:textColorHint="#888888"
+        android:inputType="textPersonName"
+        android:padding="10dp"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Label pour email -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Champ de saisie email -->
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez votre email"
+        android:textSize="16sp"
+        android:textColorHint="#888888"
+        android:inputType="textEmailAddress"
+        android:padding="10dp"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Label pour message -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Message"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Champ de saisie message -->
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez votre message"
+        android:textSize="16sp"
+        android:textColorHint="#888888"
+        android:inputType="textMultiLine"
+
+        android:padding="10dp"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Label pour sexe -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sexe"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- RadioGroup pour Masculin / Féminin -->
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp">
+
+        <RadioButton
+            android:id="@+id/radio_masculin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Masculin"/>
+
+        <RadioButton
+            android:id="@+id/radio_feminin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Féminin"/>
+    </RadioGroup>
+
+    <!-- Label pour age -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Age"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Champ de saisie age -->
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez votre age"
+        android:textSize="16sp"
+        android:textColorHint="#888888"
+        android:inputType="number"
+        android:padding="10dp"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Label pour  familiale -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Situation familiale"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- CheckBox pour  options -->
+    <CheckBox
+        android:id="@+id/checkbox_celibataire"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Célibataire"
+        android:layout_marginTop="4dp"/>
+
+    <CheckBox
+        android:id="@+id/checkbox_marie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Marié(e)"
+        android:layout_marginTop="2dp"/>
+
+    <CheckBox
+        android:id="@+id/checkbox_divorce"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Divorcé(e)"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Label pour date de naissance -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date de naissance"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- DatePicker -->
+    <DatePicker
+        android:id="@+id/datePicker_naissance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:calendarViewShown="true"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Bouton  e -->
+    <Button
+        android:id="@+id/button_submit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Soumettre"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#7241C8"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginTop="16dp"/>
+
+
+</LinearLayout>
+
